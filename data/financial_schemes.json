@@ -1,0 +1,44 @@
+{
+  "financial_schemes": [
+    {
+      "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "type": "Insurance",
+      "details": "Provides comprehensive risk coverage for crop failures due to non-preventable risks.",
+      "eligibility": "All farmers including sharecroppers and tenant farmers growing notified crops.",
+      "benefits": "Financial support in case of crop failure, stabilized farm income, encouraging farmers to adopt innovative practices.",
+      "application": "Apply through nearest agriculture department, banks, insurance companies, or Common Service Centers."
+    },
+    {
+      "name": "Kisan Credit Card (KCC)",
+      "type": "Credit",
+      "details": "Provides farmers with affordable credit for cultivation and other needs.",
+      "eligibility": "All farmers, sharecroppers, tenant farmers, and SHGs.",
+      "benefits": "Flexible credit, reduced interest burden, coverage for cultivation costs, and personal expenses.",
+      "application": "Apply at nearest bank branch or through online banking portal."
+    },
+    {
+      "name": "PM Kisan Samman Nidhi",
+      "type": "Direct Benefit Transfer",
+      "details": "Income support of ₹6,000 per year in three equal installments to all land-holding farmer families.",
+      "eligibility": "Small and marginal farmers with cultivable landholding.",
+      "benefits": "Direct cash transfer to bank accounts, supplementary income support.",
+      "application": "Register at local revenue office or online through PM-KISAN portal."
+    },
+    {
+      "name": "Soil Health Card Scheme",
+      "type": "Subsidy",
+      "details": "Provides information on soil nutrient status and recommendations for appropriate fertilizer dosage.",
+      "eligibility": "All farmers",
+      "benefits": "Improved soil fertility, reduced cultivation costs, enhanced crop productivity.",
+      "application": "Contact local agriculture officer or soil testing laboratory."
+    },
+    {
+      "name": "National Agriculture Market (e-NAM)",
+      "type": "Market Linkage",
+      "details": "Online trading platform for agricultural commodities to ensure better price discovery.",
+      "eligibility": "All farmers registered with local APMC markets.",
+      "benefits": "Better price realization, reduced transaction costs, access to larger market.",
+      "application": "Register at local APMC or through e-NAM portal."
+    }
+  ]
+}

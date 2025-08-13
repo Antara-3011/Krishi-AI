@@ -1,0 +1,176 @@
+{
+  "pests_diseases": [
+    {
+      "state": "Punjab",
+      "common_pests": [
+        {
+          "crop": "Rice",
+          "pests": ["Stem borer", "Brown planthopper", "Rice leaf folder"],
+          "management": "Regular monitoring, balanced fertilization, timely application of approved pesticides like Cartap hydrochloride or Fipronil."
+        },
+        {
+          "crop": "Wheat",
+          "pests": ["Aphids", "Termites", "Pink stem borer"],
+          "management": "Seed treatment with Imidacloprid, timely irrigation, balanced fertilization, and monitoring for early detection."
+        },
+        {
+          "crop": "Cotton",
+          "pests": ["Whitefly", "American bollworm", "Pink bollworm"],
+          "management": "Integrated Pest Management, promoting beneficial insects, pheromone traps, and judicious use of recommended insecticides."
+        }
+      ],
+      "common_diseases": [
+        {
+          "crop": "Rice",
+          "diseases": ["Bacterial leaf blight", "Rice blast", "Sheath blight"],
+          "management": "Resistant varieties, balanced fertilization, seed treatment with Carbendazim or Tricyclazole."
+        },
+        {
+          "crop": "Wheat",
+          "diseases": ["Karnal bunt", "Yellow rust", "Loose smut"],
+          "management": "Seed treatment with Carboxin + Thiram, timely sowing, and foliar sprays of Propiconazole or Tebuconazole."
+        }
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "common_pests": [
+        {
+          "crop": "Cotton",
+          "pests": ["Pink bollworm", "Jassids", "Thrips"],
+          "management": "Pheromone traps, border crops, timely picking of affected bolls, and recommended pesticides."
+        },
+        {
+          "crop": "Sugarcane",
+          "pests": ["Early shoot borer", "Top borer", "Pyrilla"],
+          "management": "Trash mulching, light earthing up, release of Trichogramma, and application of Chlorantraniliprole."
+        },
+        {
+          "crop": "Onion",
+          "pests": ["Thrips", "Onion fly"],
+          "management": "Regular irrigation, application of neem-based insecticides, and maintaining field hygiene."
+        }
+      ],
+      "common_diseases": [
+        {
+          "crop": "Cotton",
+          "diseases": ["Grey mildew", "Alternaria leaf spot", "Bacterial blight"],
+          "management": "Resistant varieties, crop rotation, and foliar sprays of copper oxychloride or Mancozeb."
+        },
+        {
+          "crop": "Grapes",
+          "diseases": ["Downy mildew", "Powdery mildew", "Anthracnose"],
+          "management": "Removal of affected parts, maintaining vineyard hygiene, and timely fungicide application."
+        }
+      ]
+    },
+    {
+      "state": "West Bengal",
+      "common_pests": [
+        {
+          "crop": "Rice",
+          "pests": ["Yellow stem borer", "Gall midge", "Brown planthopper"],
+          "management": "Light traps, balanced fertilization, and need-based application of approved insecticides."
+        },
+        {
+          "crop": "Jute",
+          "pests": ["Bihar hairy caterpillar", "Jute semi-looper", "Stem weevil"],
+          "management": "Early sowing, field sanitation, and application of recommended insecticides."
+        }
+      ],
+      "common_diseases": [
+        {
+          "crop": "Rice",
+          "diseases": ["Rice blast", "Brown spot", "Sheath rot"],
+          "management": "Resistant varieties, balanced fertilization, and application of Tricyclazole or Hexaconazole."
+        },
+        {
+          "crop": "Potato",
+          "diseases": ["Late blight", "Early blight", "Black scurf"],
+          "management": "Resistant varieties, proper drainage, and timely application of Mancozeb or Metalaxyl."
+        }
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "common_pests": [
+        {
+          "crop": "Rice",
+          "pests": ["Brown planthopper", "Rice leaf folder", "Green leafhopper"],
+          "management": "Alternate wetting and drying, balanced fertilization, and application of approved insecticides."
+        },
+        {
+          "crop": "Sugarcane",
+          "pests": ["Internode borer", "Top borer", "Root grub"],
+          "management": "Trash mulching, release of Trichogramma, and application of recommended pesticides."
+        }
+      ],
+      "common_diseases": [
+        {
+          "crop": "Rice",
+          "diseases": ["Blast", "Bacterial leaf blight", "Grain discoloration"],
+          "management": "Resistant varieties, balanced fertilization, and timely application of fungicides."
+        },
+        {
+          "crop": "Banana",
+          "diseases": ["Panama wilt", "Sigatoka leaf spot", "Bunchy top"],
+          "management": "Disease-free planting material, field sanitation, and regular monitoring."
+        }
+      ]
+    },
+    {
+      "state": "Gujarat",
+      "common_pests": [
+        {
+          "crop": "Cotton",
+          "pests": ["Pink bollworm", "Whitefly", "Aphids"],
+          "management": "Pheromone traps, timely picking, and judicious application of approved insecticides."
+        },
+        {
+          "crop": "Groundnut",
+          "pests": ["Leaf miner", "Aphids", "White grub"],
+          "management": "Deep plowing, crop rotation, and application of recommended insecticides."
+        }
+      ],
+      "common_diseases": [
+        {
+          "crop": "Cotton",
+          "diseases": ["Alternaria leaf spot", "Bacterial blight", "Root rot"],
+          "management": "Seed treatment, crop rotation, and timely application of fungicides."
+        },
+        {
+          "crop": "Groundnut",
+          "diseases": ["Tikka leaf spot", "Collar rot", "Stem rot"],
+          "management": "Resistant varieties, seed treatment, and application of Mancozeb or Tebuconazole."
+        }
+      ]
+    },
+    {
+      "state": "Uttar Pradesh",
+      "common_pests": [
+        {
+          "crop": "Wheat",
+          "pests": ["Aphids", "Termites", "Pink stem borer"],
+          "management": "Seed treatment, balanced fertilization, and timely application of approved insecticides."
+        },
+        {
+          "crop": "Sugarcane",
+          "pests": ["Top borer", "Root borer", "Pyrilla"],
+          "management": "Trash mulching, light earthing up, and application of recommended insecticides."
+        }
+      ],
+      "common_diseases": [
+        {
+          "crop": "Wheat",
+          "diseases": ["Yellow rust", "Karnal bunt", "Loose smut"],
+          "management": "Resistant varieties, seed treatment, and timely application of fungicides."
+        },
+        {
+          "crop": "Potato",
+          "diseases": ["Late blight", "Early blight", "Black scurf"],
+          "management": "Resistant varieties, proper drainage, and timely application of fungicides."
+        }
+      ]
+    }
+  ]
+}

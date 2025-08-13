@@ -1,0 +1,60 @@
+{
+  "crops": [
+    {
+      "name": "Rice",
+      "scientific_name": "Oryza sativa",
+      "growing_season": "Kharif",
+      "water_requirements": "High",
+      "ideal_temperature": "24-30°C",
+      "suitable_soil": "Clay or clay loam",
+      "days_to_maturity": "115-150",
+      "common_varieties": ["Basmati", "IR64", "MTU1010", "Swarna"],
+      "common_pests": ["Stem borer", "Brown plant hopper", "Rice blast"],
+      "irrigation_schedule": "Keep 2-5 cm standing water until 2 weeks before harvest",
+      "fertilizer": "NPK 120:60:60 kg/ha",
+      "regions": ["Punjab", "Haryana", "Uttar Pradesh", "West Bengal", "Tamil Nadu"]
+    },
+    {
+      "name": "Wheat",
+      "scientific_name": "Triticum aestivum",
+      "growing_season": "Rabi",
+      "water_requirements": "Medium",
+      "ideal_temperature": "15-25°C",
+      "suitable_soil": "Loam to clay loam",
+      "days_to_maturity": "120-150",
+      "common_varieties": ["HD 2967", "HD 3086", "PBW 550", "DBW 17"],
+      "common_pests": ["Aphids", "Termites", "Powdery mildew"],
+      "irrigation_schedule": "4-6 irrigations during entire growing season",
+      "fertilizer": "NPK 120:60:40 kg/ha",
+      "regions": ["Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh", "Rajasthan"]
+    },
+    {
+      "name": "Cotton",
+      "scientific_name": "Gossypium hirsutum",
+      "growing_season": "Kharif",
+      "water_requirements": "Medium",
+      "ideal_temperature": "21-30°C",
+      "suitable_soil": "Deep black soil, alluvial soil",
+      "days_to_maturity": "150-180",
+      "common_varieties": ["Bt Cotton", "Desi Cotton", "American Cotton"],
+      "common_pests": ["Bollworm", "Whitefly", "Jassids"],
+      "irrigation_schedule": "Avoid waterlogging, critical irrigation at flowering and boll formation",
+      "fertilizer": "NPK 100:50:50 kg/ha",
+      "regions": ["Gujarat", "Maharashtra", "Telangana", "Punjab", "Haryana"]
+    },
+    {
+      "name": "Sugarcane",
+      "scientific_name": "Saccharum officinarum",
+      "growing_season": "Year-round",
+      "water_requirements": "High",
+      "ideal_temperature": "21-27°C",
+      "suitable_soil": "Loam to clay loam",
+      "days_to_maturity": "300-365",
+      "common_varieties": ["Co 86032", "Co 0238", "Co 118", "CoC 671"],
+      "common_pests": ["Early shoot borer", "Top borer", "Red rot"],
+      "irrigation_schedule": "25-30 irrigations throughout growing period",
+      "fertilizer": "NPK 250:100:120 kg/ha",
+      "regions": ["Uttar Pradesh", "Maharashtra", "Karnataka", "Tamil Nadu", "Bihar"]
+    }
+  ]
+}

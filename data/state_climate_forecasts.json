@@ -1,0 +1,136 @@
+{
+  "climate_forecasts": [
+    {
+      "state": "Punjab",
+      "current_season": "Kharif",
+      "forecast": {
+        "rainfall": "Normal to above normal",
+        "temperature": "Normal",
+        "humidity": "High in July-August",
+        "warnings": "Possible heavy rainfall events in July"
+      },
+      "next_season": "Rabi",
+      "next_forecast": {
+        "rainfall": "Normal",
+        "temperature": "Slight below normal in December-January",
+        "humidity": "Normal",
+        "warnings": "Possible frost events in December-January"
+      },
+      "recommendations": [
+        "Prepare for drainage to manage excess water in rice fields",
+        "Monitor for increased pest pressure due to high humidity",
+        "Plan for timely harvesting to avoid damage from late monsoon rains"
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "current_season": "Kharif",
+      "forecast": {
+        "rainfall": "Normal with uneven distribution",
+        "temperature": "Normal to slightly above normal",
+        "humidity": "Moderate to high",
+        "warnings": "Dry spells likely in late August"
+      },
+      "next_season": "Rabi",
+      "next_forecast": {
+        "rainfall": "Below normal",
+        "temperature": "Normal",
+        "humidity": "Low to moderate",
+        "warnings": "Possible water stress for rabi crops"
+      },
+      "recommendations": [
+        "Adopt drought-resistant varieties for late kharif sowing",
+        "Implement water conservation measures for rabi season",
+        "Consider short-duration crops if monsoon is delayed"
+      ]
+    },
+    {
+      "state": "West Bengal",
+      "current_season": "Kharif",
+      "forecast": {
+        "rainfall": "Above normal",
+        "temperature": "Normal",
+        "humidity": "High",
+        "warnings": "Possibility of flooding in low-lying areas"
+      },
+      "next_season": "Rabi",
+      "next_forecast": {
+        "rainfall": "Normal",
+        "temperature": "Normal",
+        "humidity": "Moderate",
+        "warnings": "Early withdrawal of winter may affect wheat"
+      },
+      "recommendations": [
+        "Ensure proper drainage systems in rice fields",
+        "Monitor for increased disease pressure in humid conditions",
+        "Consider raised bed cultivation in flood-prone areas"
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "current_season": "Kuruvai",
+      "forecast": {
+        "rainfall": "Normal to below normal",
+        "temperature": "Above normal",
+        "humidity": "Moderate",
+        "warnings": "Water stress likely in rainfed areas"
+      },
+      "next_season": "Samba",
+      "next_forecast": {
+        "rainfall": "Normal (Northeast monsoon)",
+        "temperature": "Normal",
+        "humidity": "High during monsoon months",
+        "warnings": "Cyclonic storms possible in October-November"
+      },
+      "recommendations": [
+        "Adopt water-saving technologies like SRI for rice",
+        "Prepare contingency plans for delayed northeast monsoon",
+        "Monitor for pests that thrive in hot, dry conditions"
+      ]
+    },
+    {
+      "state": "Gujarat",
+      "current_season": "Kharif",
+      "forecast": {
+        "rainfall": "Normal to below normal",
+        "temperature": "Above normal",
+        "humidity": "Moderate",
+        "warnings": "Dry spells likely in August"
+      },
+      "next_season": "Rabi",
+      "next_forecast": {
+        "rainfall": "Below normal",
+        "temperature": "Normal",
+        "humidity": "Low",
+        "warnings": "Water scarcity may affect rabi crops"
+      },
+      "recommendations": [
+        "Promote drought-resistant varieties of cotton and groundnut",
+        "Implement soil moisture conservation practices",
+        "Consider micro-irrigation systems for efficient water use"
+      ]
+    },
+    {
+      "state": "Uttar Pradesh",
+      "current_season": "Kharif",
+      "forecast": {
+        "rainfall": "Normal",
+        "temperature": "Normal",
+        "humidity": "Moderate to high",
+        "warnings": "Localized flooding possible in eastern regions"
+      },
+      "next_season": "Rabi",
+      "next_forecast": {
+        "rainfall": "Normal to below normal",
+        "temperature": "Normal with cold waves in January",
+        "humidity": "Low to moderate",
+        "warnings": "Fog may affect December-January crops"
+      },
+      "recommendations": [
+        "Ensure proper drainage in eastern regions",
+        "Timely sowing of rabi crops after kharif harvest",
+        "Monitor wheat for yellow rust if winter is mild"
+      ]
+    }
+  ]
+}

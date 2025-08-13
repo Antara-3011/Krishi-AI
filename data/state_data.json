@@ -1,0 +1,238 @@
+{
+  "states": [
+    {
+      "name": "Punjab",
+      "crops": ["Rice", "Wheat", "Cotton", "Maize", "Sugarcane", "Barley"],
+      "soil_types": ["Alluvial soil", "Loamy soil"],
+      "climate": "Subtropical continental monsoon",
+      "avg_rainfall": "649 mm",
+      "irrigation_sources": ["Canals", "Tube wells", "Wells"],
+      "major_seasons": ["Kharif", "Rabi"],
+      "local_schemes": [
+        {
+          "name": "Punjab Agri Export Corporation",
+          "details": "Promotes export of agricultural products from Punjab",
+          "eligibility": "Farmers and agricultural enterprises in Punjab"
+        },
+        {
+          "name": "Soil Health Card Scheme (Punjab)",
+          "details": "State implementation of soil health monitoring program",
+          "eligibility": "All farmers in Punjab"
+        }
+      ],
+      "crop_calendar": [
+        {
+          "crop": "Rice",
+          "sowing_time": "June-July",
+          "harvesting_time": "October-November",
+          "irrigation_schedule": "Keep 5cm standing water from transplanting until 2 weeks before harvest"
+        },
+        {
+          "crop": "Wheat",
+          "sowing_time": "October-November",
+          "harvesting_time": "April-May",
+          "irrigation_schedule": "First irrigation 20-25 days after sowing, then at intervals of 15-20 days"
+        }
+      ],
+      "market_information": {
+        "major_markets": ["Khanna", "Ludhiana", "Jalandhar", "Amritsar"],
+        "price_trends": "Premium prices for basmati rice and quality wheat"
+      }
+    },
+    {
+      "name": "Maharashtra",
+      "crops": ["Cotton", "Jowar", "Bajra", "Sugarcane", "Onion", "Grapes", "Oranges"],
+      "soil_types": ["Black soil", "Red soil", "Laterite soil"],
+      "climate": "Tropical monsoon with variations across regions",
+      "avg_rainfall": "1200 mm",
+      "irrigation_sources": ["Dams", "Wells", "Drip irrigation"],
+      "major_seasons": ["Kharif", "Rabi", "Summer"],
+      "local_schemes": [
+        {
+          "name": "Maharashtra Agriculture Competitiveness Project",
+          "details": "Enhances productivity through improved technologies",
+          "eligibility": "Farmers in the project areas of Maharashtra"
+        },
+        {
+          "name": "Jalyukta Shivar Abhiyan",
+          "details": "Water conservation program to make villages drought-proof",
+          "eligibility": "Villages in drought-prone areas of Maharashtra"
+        }
+      ],
+      "crop_calendar": [
+        {
+          "crop": "Cotton",
+          "sowing_time": "June-July",
+          "harvesting_time": "November-February",
+          "irrigation_schedule": "Critical irrigation at flowering and boll formation stages"
+        },
+        {
+          "crop": "Sugarcane",
+          "sowing_time": "January-February (Adsali), June-July (Eksali)",
+          "harvesting_time": "December-March",
+          "irrigation_schedule": "30-35 irrigations for Adsali sugarcane, 25-30 for Eksali"
+        }
+      ],
+      "market_information": {
+        "major_markets": ["Pune", "Nashik", "Nagpur", "Mumbai"],
+        "price_trends": "Premium for export-quality grapes, oranges and onions"
+      }
+    },
+    {
+      "name": "West Bengal",
+      "crops": ["Rice", "Jute", "Tea", "Potato", "Pulses", "Oilseeds"],
+      "soil_types": ["Alluvial soil", "Red lateritic soil", "Terai soil"],
+      "climate": "Tropical wet-and-dry",
+      "avg_rainfall": "1750 mm",
+      "irrigation_sources": ["Rivers", "Ponds", "Shallow tube wells"],
+      "major_seasons": ["Pre-Kharif", "Kharif", "Rabi"],
+      "local_schemes": [
+        {
+          "name": "Bangla Fasal Bima Yojana",
+          "details": "State crop insurance scheme",
+          "eligibility": "All farmers in West Bengal"
+        },
+        {
+          "name": "Matir Katha",
+          "details": "Soil testing and advisory services",
+          "eligibility": "All farmers in West Bengal"
+        }
+      ],
+      "crop_calendar": [
+        {
+          "crop": "Rice (Aman)",
+          "sowing_time": "June-July",
+          "harvesting_time": "November-December",
+          "irrigation_schedule": "Maintain 2-3 cm water level during critical stages"
+        },
+        {
+          "crop": "Jute",
+          "sowing_time": "March-April",
+          "harvesting_time": "July-August",
+          "irrigation_schedule": "Every 7-10 days depending on soil moisture"
+        }
+      ],
+      "market_information": {
+        "major_markets": ["Kolkata", "Siliguri", "Burdwan", "Malda"],
+        "price_trends": "Premium for quality jute and aromatic rice varieties"
+      }
+    },
+    {
+      "name": "Tamil Nadu",
+      "crops": ["Rice", "Sugarcane", "Coconut", "Cotton", "Banana", "Turmeric"],
+      "soil_types": ["Red soil", "Black soil", "Laterite soil", "Alluvial soil"],
+      "climate": "Tropical with northeast and southwest monsoons",
+      "avg_rainfall": "950 mm",
+      "irrigation_sources": ["Canals", "Wells", "Tanks", "Drip irrigation"],
+      "major_seasons": ["Kuruvai", "Samba", "Thaladi"],
+      "local_schemes": [
+        {
+          "name": "Tamil Nadu Precision Farming Project",
+          "details": "Promotes water-saving and yield-enhancing technologies",
+          "eligibility": "Farmers in selected districts of Tamil Nadu"
+        },
+        {
+          "name": "Mission on Sustainable Dryland Agriculture",
+          "details": "Enhances productivity of dryland farming systems",
+          "eligibility": "Farmers in dryland areas of Tamil Nadu"
+        }
+      ],
+      "crop_calendar": [
+        {
+          "crop": "Rice (Kuruvai)",
+          "sowing_time": "June-July",
+          "harvesting_time": "September-October",
+          "irrigation_schedule": "Maintain 5cm water from transplanting to flowering"
+        },
+        {
+          "crop": "Sugarcane",
+          "sowing_time": "December-January",
+          "harvesting_time": "December-March (after 12 months)",
+          "irrigation_schedule": "Every 7-10 days, critical during formative phase"
+        }
+      ],
+      "market_information": {
+        "major_markets": ["Chennai", "Coimbatore", "Madurai", "Trichy"],
+        "price_trends": "Premium for quality coconut, turmeric, and bananas"
+      }
+    },
+    {
+      "name": "Gujarat",
+      "crops": ["Cotton", "Groundnut", "Bajra", "Castor", "Wheat", "Cumin"],
+      "soil_types": ["Black soil", "Sandy loam", "Alluvial soil", "Saline soil"],
+      "climate": "Tropical and subtropical with arid to semi-arid conditions",
+      "avg_rainfall": "800 mm",
+      "irrigation_sources": ["Narmada Canal", "Tube wells", "Check dams", "Drip irrigation"],
+      "major_seasons": ["Kharif", "Rabi", "Summer"],
+      "local_schemes": [
+        {
+          "name": "Sujalam Sufalam Yojana",
+          "details": "Water conservation and irrigation improvement program",
+          "eligibility": "Farmers in water-scarce regions of Gujarat"
+        },
+        {
+          "name": "Gujarat Green Revolution Company",
+          "details": "Promotes micro-irrigation systems with subsidies",
+          "eligibility": "All farmers in Gujarat"
+        }
+      ],
+      "crop_calendar": [
+        {
+          "crop": "Cotton",
+          "sowing_time": "May-June",
+          "harvesting_time": "October-January",
+          "irrigation_schedule": "Critical irrigation at square formation, flowering and boll development"
+        },
+        {
+          "crop": "Groundnut",
+          "sowing_time": "June-July",
+          "harvesting_time": "October-November",
+          "irrigation_schedule": "Critical irrigation at pegging, pod development and pod maturation"
+        }
+      ],
+      "market_information": {
+        "major_markets": ["Rajkot", "Ahmedabad", "Surat", "Gondal"],
+        "price_trends": "Premium for long-staple cotton and quality groundnut"
+      }
+    },
+    {
+      "name": "Uttar Pradesh",
+      "crops": ["Wheat", "Rice", "Sugarcane", "Potato", "Pulses", "Maize"],
+      "soil_types": ["Alluvial soil", "Terai soil"],
+      "climate": "Subtropical monsoon with hot summers and cool winters",
+      "avg_rainfall": "990 mm",
+      "irrigation_sources": ["Canals", "Tube wells", "Rivers"],
+      "major_seasons": ["Kharif", "Rabi", "Zaid"],
+      "local_schemes": [
+        {
+          "name": "UP Kisan Uday Yojana",
+          "details": "Promotes modern farming techniques and implements",
+          "eligibility": "Small and marginal farmers in Uttar Pradesh"
+        },
+        {
+          "name": "Farm Machinery Bank Scheme",
+          "details": "Provides access to agricultural machinery on rental basis",
+          "eligibility": "Farmer groups and cooperatives in Uttar Pradesh"
+        }
+      ],
+      "crop_calendar": [
+        {
+          "crop": "Wheat",
+          "sowing_time": "November-December",
+          "harvesting_time": "April-May",
+          "irrigation_schedule": "First irrigation 20-25 days after sowing, then at crown root initiation, tillering, jointing, flowering and grain filling stages"
+        },
+        {
+          "crop": "Sugarcane",
+          "sowing_time": "February-March (Spring), October-November (Autumn)",
+          "harvesting_time": "January-March (after 12-18 months)",
+          "irrigation_schedule": "Light but frequent irrigations every 10-15 days"
+        }
+      ],
+      "market_information": {
+        "major_markets": ["Lucknow", "Kanpur", "Varanasi", "Meerut"],
+        "price_trends": "Premium for early wheat and quality potatoes"
+      }
+    }
+  ]
+}

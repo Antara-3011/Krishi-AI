@@ -1,0 +1,52 @@
+{
+  "weather_impacts": [
+    {
+      "crop": "Rice",
+      "condition": "high_temperature",
+      "impact": "Temperatures above 35°C can cause spikelet sterility and reduced yields.",
+      "recommendation": "Use heat-tolerant varieties and adjust planting dates to avoid flowering during peak summer."
+    },
+    {
+      "crop": "Rice",
+      "condition": "drought",
+      "impact": "Water stress during reproductive stage severely reduces yields.",
+      "recommendation": "Ensure irrigation during critical growth stages, especially during panicle initiation and flowering."
+    },
+    {
+      "crop": "Wheat", 
+      "condition": "frost",
+      "impact": "Frost during flowering can cause sterility and severe yield loss.",
+      "recommendation": "Adjust sowing dates to avoid flowering during frost-prone periods."
+    },
+    {
+      "crop": "Wheat",
+      "condition": "heat_wave",
+      "impact": "Terminal heat stress during grain filling reduces grain size and quality.",
+      "recommendation": "Early sowing to escape terminal heat, use heat-tolerant varieties."
+    },
+    {
+      "crop": "Cotton",
+      "condition": "heavy_rainfall",
+      "impact": "Waterlogging causes root rot and boll drop.",
+      "recommendation": "Ensure proper drainage, avoid low-lying areas for cultivation."
+    },
+    {
+      "crop": "Cotton",
+      "condition": "drought",
+      "impact": "Drought during boll formation reduces yield significantly.",
+      "recommendation": "Drip irrigation, mulching, and irrigation at critical stages."
+    },
+    {
+      "crop": "Sugarcane",
+      "condition": "flood",
+      "impact": "Prolonged waterlogging causes root and stem rot.",
+      "recommendation": "Plant on ridges, ensure field drainage, select flood-tolerant varieties."
+    },
+    {
+      "crop": "Sugarcane",
+      "condition": "drought",
+      "impact": "Reduced cane growth and sugar content.",
+      "recommendation": "Drip irrigation, trash mulching, irrigation at grand growth phase."
+    }
+  ]
+}
